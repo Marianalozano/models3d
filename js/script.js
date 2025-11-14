@@ -39,7 +39,7 @@ function init() {
   renderer.setSize(window.innerWidth, window.innerHeight);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.xr.enabled = true;
-  renderer.xr.setReferenceSpaceType('local-floor');
+  renderer.xr.setReferenceSpaceType('local');
   app.appendChild(renderer.domElement);
   document.body.appendChild(VRButton.createButton(renderer));
 
