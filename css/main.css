@@ -1,0 +1,181 @@
+/* ====== Base ====== */
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #020617;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #e9edf2;
+  overflow: hidden;
+}
+
+/* Canvas 3D */
+#app {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+/* ====== Navbar ====== */
+.ui-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.top-nav {
+  pointer-events: auto;
+  width: 100%;
+  padding: 12px 0;
+  background: rgba(2, 8, 23, 0.85);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+}
+
+/* Contenido centrado del navbar */
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  border-radius: 18px;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.45);
+}
+
+/* Logo circular */
+.logo-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 30% 30%, #bbf7d0 0, #22c55e 40%, #0f172a 100%);
+  box-shadow: 0 0 18px rgba(34,197,94,0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Texto del navbar */
+.nav-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.nav-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.nav-subtitle {
+  font-size: 0.74rem;
+  opacity: 0.75;
+  color: #cbd5e1;
+}
+
+/* ====== Footer ====== */
+.ui-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding-bottom: 12px;
+  text-align: center;
+  z-index: 10;
+}
+
+.footer-inner {
+  display: inline-block;
+  background: rgba(15, 23, 42, 0.85);
+  padding: 8px 16px;
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #e5e5e5;
+  font-size: 0.78rem;
+}
+
+/* ====== VRButton (moverlo a un lado y hacerlo pequeño) ====== */
+#VRButton {
+  position: fixed !important;
+  bottom: 24px !important;
+  right: 24px !important;
+  top: auto !important;
+  left: auto !important;
+
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: auto !important;
+  max-height: 40px !important;
+  padding: 8px 14px !important;
+
+  border-radius: 999px !important;
+  background: rgba(15,23,42,0.95) !important;
+  color: #e5e7eb !important;
+  border: 1px solid rgba(148,163,184,0.7) !important;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.7) !important;
+
+  font-weight: 600 !important;
+  font-size: 0.7rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.12em !important;
+
+  writing-mode: initial !important;
+  transform: none !important;
+  -webkit-transform: none !important;
+  cursor: pointer !important;
+
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  z-index: 1000 !important;
+  transition: all 0.25s ease !important;
+}
+
+#VRButton:hover {
+  background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.95), rgba(15, 23, 42, 1)) !important;
+  border-color: rgba(226, 232, 240, 0.95) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 640px) {
+  .nav-center {
+    padding: 8px 14px;
+  }
+
+  .logo-circle {
+    width: 36px;
+    height: 36px;
+    font-size: 0.7rem;
+  }
+
+  .nav-title {
+    font-size: 0.9rem;
+  }
+
+  .nav-subtitle {
+    font-size: 0.65rem;
+  }
+
+  #VRButton {
+    bottom: 16px !important;
+    right: 16px !important;
+    padding: 7px 12px !important;
+    font-size: 0.65rem !important;
+  }
+}
